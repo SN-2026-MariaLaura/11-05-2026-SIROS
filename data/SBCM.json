@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01T01:48:37.633923+00:00",
-  "data_referencia": "2026-12-31",
+  "updated_at": "2027-01-01T17:09:40.343995+00:00",
+  "data_referencia": "2027-01-01",
   "airport_icao": "SBCM",
   "airport_name": "SBCM",
   "airport_info": {
-    "sg_aerodromo_icao": "SBCM",
-    "sg_aerodromo_iata": "",
-    "descricao": "DIOMÍCIO FREITAS - FORQUILHINHA - SC - BRASIL"
+    "sg_aerodromo_icao": "SBPB",
+    "sg_aerodromo_iata": "PHB",
+    "descricao": "AEROPORTO INTERNACIONAL DE PARNAÍBA / PREFEITO DOUTOR JOÃO SILVA FILHO - PARNAÍBA - PI - BRASIL"
   },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
